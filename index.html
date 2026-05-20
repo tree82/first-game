@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>탈출</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      font-family: monospace;
+
+      display: flex;
+      justify-content: center;
+
+      padding-top: 20px;
+    }
+
+    #ui {
+      width: 1000px;
+    }
+
+    /* 위쪽 정보창 */
+    #top {
+      display: none;   /* 처음엔 숨김 */
+      justify-content: space-between;
+      margin-bottom: 10px;
+}
+
+    #map,
+    #item {
+      border: 1px solid white;
+      padding: 10px;
+      width: 48%;
+      min-height: 80px;
+
+      white-space: pre;
+    }
+
+    /* 게임 화면 */
+    #screen {
+      white-space: pre;
+      font-size: 18px;
+      line-height: 1.6;
+
+      border: 1px solid white;
+      padding: 20px;
+
+      min-height: 400px;
+    }
+
+    /* 📱 모바일 터치 버튼 */
+    #mobile-controls {
+
+      position: fixed;
+
+      bottom: 10px;
+      left: 50%;
+
+      transform: translateX(-50%);
+
+      display: flex;
+      flex-wrap: wrap;
+
+      justify-content: center;
+
+      gap: 10px;
+
+      width: 95%;
+
+      z-index: 999;
+    }
+
+    #mobile-controls button {
+
+      background: black;
+
+      color: white;
+
+      border: 2px solid white;
+
+      padding: 12px 16px;
+
+      font-size: 16px;
+
+      border-radius: 8px;
+
+      font-family: monospace;
+    }
+
+    /* 버튼 눌렀을 때 */
+    #mobile-controls button:active {
+
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="ui">
+
+    <div id="top">
+      <div id="map"></div>
+      <div id="item"></div>
+    </div>
+
+    <pre id="screen"></pre>
+
+    <!-- 📱 모바일 버튼 -->
+  <div id="mobile-controls">
+
+    <button id="btn-up">↑</button>
+    <button id="btn-down">↓</button>
+    <button id="btn-enter">선택</button>
+
+    <button id="btn-radio">라디오</button>
+    <button id="btn-heal">회복약</button>
+    <button id="btn-note">수첩</button>
+
+  </div>
+
+  </div>
+
+  <script src="game.js"></script>
+
+</body>
+</html>
